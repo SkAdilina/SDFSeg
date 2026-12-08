@@ -5,7 +5,7 @@ We present SDFSeg, a longitudinal deep learning segmentation framework that enfo
 ## Repository Structure
 
 ```
-model/
+Models/
 ├── Baseline_ERC/            # Stage 1: Dice-only model for the entorhinal cortex
 ├── Baseline_Hippocampus/    # Stage 1: Dice-only model for the hippocampus
 ├── SDFSeg_ERC/              # Stage 2: SDFSeg model for the entorhinal cortex
